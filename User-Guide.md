@@ -1,6 +1,18 @@
 The IIS Sandbox supports several testing modes and operations. 
 
-# Basic Operations Supported
+# Operations Supported
+
+## Send Now
+
+Both update (VXU) and query (QBP) messages can be submitted at any time. 
+
+## Status
+
+Here you can search through messages you recently submitted. The last 500 you submitted are available to search. 
+
+## CDC WSDL
+
+This is the end point that you should point external systems to for testing. This menu option will also allow you to find the CDC WSDL.  
 
 ## Authentication
 
