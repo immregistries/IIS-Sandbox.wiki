@@ -24,10 +24,10 @@ All RSP types are supported. Records that were previously submitted can be queri
 
 For testing purposes the IIS Sandbox can be induced to behave in different non-standard ways. This is determined by the name of the facility that you are submitting to:
 
-* Lime: Responses will be not include some non-critical required fields
-* Coconut: Forecast never be returned, IIS doesn't support forecasting
-* Orange: Z32 is always returned for query matches, even if it should be a Z42
-* Lemon: Vaccinations are randomly not returned, this IIS appears to not reliably store information
+* **Lime**: Responses will not include some non-critical required fields
+* **Coconut**: Forecast never be returned, IIS doesn't support forecasting
+* **Orange**: Z32 is always returned for query matches, even if it should be a Z42
+* **Lemon**: Vaccinations are randomly not returned, this IIS appears to not reliably store information
 
 So if you wanted a system that didn't support forecasting then you might submit to a facility named "Smith Coconut Family". As long as the word "Coconut" appears somewhere in the name then the IIS Sandbox will follow those rules. 
 
