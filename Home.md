@@ -2,6 +2,6 @@ The IIS Sandbox replicates the functionality of an IIS HL7 interface and perform
 
 By default the IIS Sandbox is built to meet all national standards and perform correctly, but it can also be configured to behave in non-standard modes. This system is designed for use in test environments only. Real data should never be submitted to the IIS Sandbox. 
 
-Please see the User Guide for detailed operation information. 
+Please see the [User Guide](User-Guide) for detailed operation information. 
 
 This project depends on a NIST project that is located here: https://github.com/usnistgov/vaccination_deduplication
