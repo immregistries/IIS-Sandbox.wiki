@@ -1,7 +1,5 @@
-The IIS Sandbox replicates the functionality of an IIS interface and from an outside (EHR) perspective appears to be a fully functioning IIS. This application is a working demonstration of two concepts:
-1. The ideal interface, one that meets all national standards for form and function.
-2. A sub-optimal interface, which behaves incorrectly in predictable ways
+The IIS Sandbox replicates the functionality of an IIS HL7 interface and performs in all ways as an IIS would from the perspective of an outside system (e.g. EHR). 
 
-This system can thus be used to ensure that IIS measurement processes are working correctly and also as a target system for testing other systems, such as EHRs. 
+By default the IIS Sandbox is built to meet all national standards and perform correctly, but it can also be configured to behave in non-standard modes. This system is designed for use in test environments only. Real data should never be submitted to the IIS Sandbox. 
 
 This project depends on a NIST project that is located here: https://github.com/usnistgov/vaccination_deduplication
