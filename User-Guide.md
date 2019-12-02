@@ -6,23 +6,11 @@ The IIS Sandbox supports several testing modes and operations.
 
 Both update (VXU) and query (QBP) messages can be submitted at any time. 
 
-## Status
-
-Here you can search through messages you recently submitted. The last 500 you submitted are available to search. 
-
-## CDC WSDL
-
-This is the end point that you should point external systems to for testing. This menu option will also allow you to find the CDC WSDL.  
-
-## Authentication
-
-Creating an account is very simple. Just submit a request with a new Facility Id and an access account with be created using the given username and password as the access credentials. Then access to the data for that Facility is now only given to those requests that have the right username and password. Setting up additional accounts for this facility are not currently supported. The data that is submitted is not merged or matched with data sent by other facilities. Each facility acts as if it were its own IIS. 
-
-## VXU & ACK
+### VXU & ACK
 
 The vaccines and patient information is stored for later retrieval. 
 
-## QBP & RSP
+### QBP & RSP
 
 All RSP types are supported. Records that were previously submitted can be queried out. The query rules are as follows:
 
@@ -31,6 +19,26 @@ All RSP types are supported. Records that were previously submitted can be queri
 * Possible Match: If no exact match is found then it looks for all records (for this facility) that have the same date of birth and either the same last name or same first name. 
 
 * Force Possible Match: If the middle name in the query parameters is "Multi" and an exact match is found, the returned result will list two possible matches with the same record listed twice. This is to allow for testing of the multiple match scenario without having to setup a multiple records to match in the system. 
+
+## Messages
+
+Here you can search through messages you recently submitted. You can also search message pairs by contents of either the request or response. The message order is from the latest to the earliest. 
+
+## Patients
+
+Here you can search through the messages from the patient perspective. This view will aggregate reports for the same patient together so that you can see entire history of the patient record being created and queried back. (Does not show links to queries that returned this record as a possible match, only shows direct matches returned.) The message order is from the earliest to that latest (reverse from the Messages screen above.) 
+
+## CDC WSDL
+
+This is the end point that you should point external systems to for testing. This menu option will also allow you to find the CDC WSDL.  
+
+# Authentication
+
+Creating an account is very simple. Just submit a request with a new Facility Id and an access account with be created using the given username and password as the access credentials. Then access to the data for that Facility is now only given to those requests that have the right username and password. Setting up additional accounts for this facility are not currently supported. The data that is submitted is not merged or matched with data sent by other facilities. Each facility acts as if it were its own IIS. 
+
+When the database is refreshed all submitted data and accounts are deleted. However there are no additional steps needed to re-establish authentication. Simply continue submitting the same credentials and the new account will be automatically created.
+
+If you do forget your credentials then simply create a new account using a new facility id that has not yet been used. (You can see the list of current facilities on the main IIS Sandbox page.) Or you can simply wait for the database refresh when all the facilities will be removed and you can re-create yours with new credentials. 
 
 # Flavors of Response
 
