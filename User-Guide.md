@@ -49,6 +49,10 @@ For testing purposes the IIS Sandbox can be induced to behave in different non-s
 * **Orange**: Z32 is always returned for query matches, even if it should be a Z42
 * **Lemon**: Vaccinations are randomly not returned, this IIS appears to not reliably store information
 * **Green**: Will never return Typhoid (CVX 91). This is to replicate functionality in Rhode Island (where the state fruit is the Rhode Island Greening Apple.)
+* **Snail**: Will sometimes not return patients until a certain amount of time has past. When the server minute is evenly divisible by 4 there is no delay, but the next minute no record is returned until it has been in the sandbox for 30 seconds, and the next minute for 60 seconds, and the next minute for 90 seconds. Then for the next minute, which is divisible by 4 this pattern is repeated. Thus sometimes records are returned right away and sometimes they are very slow. 
+* **Snail30**: Will not return any record until 30 seconds has elapsed since receipt of original record. 
+* **Snail60**: Will not return any record until 60 seconds has elapsed since receipt of original record. 
+* **Snail90**: Will not return any record until 90 seconds has elapsed since receipt of original record. 
 
 So if you wanted a system that didn't support forecasting then you might submit to a facility named "Smith Coconut Family". As long as the word "Coconut" appears somewhere in the name then the IIS Sandbox will follow those rules. 
 
