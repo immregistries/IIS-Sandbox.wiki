@@ -67,3 +67,25 @@ For each project you will need to run the following command in the project folde
 ## Step 9: Open project in Eclipse
 
 Create new project in Eclipse and give it the same name as the folder in your dev directory. This will trigger Eclipse to open the project and read the setup that maven created. 
+
+# MySQL Database
+
+## Step 1: Install MySQL Database
+
+## Step 2: Create IIS Sandbox Database
+
+Login to the MySQL Database using any client you would like. Run this script: https://github.com/immregistries/IIS-Sandbox/blob/master/src/database/create-database.sql
+
+This will create the default database, user and tables needed for the IIS Sandbox. 
+
+# Deploy on Tomcat
+
+## Step 1: Build using maven
+
+Navigate to the IIS Sandbox base folder where the pom.xml file is and execute this command: 
+
+`mvn clean install -Dmaven.test.skip=true'
+
+## Step 2: Deploy under tomcat
+
+Copy the IIS Sandbox war file under the /target directory to the /webapps directory of Tomcat. Start Tomcat and it will be expanded and started. Then go to http://localhost:8080/iis-sandbox to login. 
