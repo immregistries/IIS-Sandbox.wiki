@@ -5,3 +5,7 @@ By default the IIS Sandbox is built to meet all national standards and perform c
 Please see the [User Guide](User-Guide) for detailed operation information. 
 
 This project depends on a NIST project that is located here: https://github.com/usnistgov/vaccination_deduplication
+
+FHIR Demonstration
+
+[FHIR Demonstration Documentation](https://github.com/immregistries/IIS-Sandbox/blob/master/src/main/demo/Walkthrough.md)
